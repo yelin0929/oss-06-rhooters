@@ -7,13 +7,116 @@
   <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="../css/common.css">
   <style>
-    .join-photo { margin: 1.5rem 0; }
-    .join-photo img { display: block; max-width: 100%; height: auto; }
-    .join-photo figcaption { margin-top: .5rem; }
-    .join-table { width: 100%; max-width: 40rem; border-collapse: collapse; }
-    .join-table caption { padding-bottom: .5rem; text-align: left; font-weight: bold; }
-    .join-table th, .join-table td { padding: .6rem .8rem; border: 1px solid #d5dce7; text-align: left; }
-    .join-table th { background: #f1f5fb; }
+    /* 가입 안내 페이지에만 적용하는 배치 */
+    .join-page.container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px 56px;
+    }
+
+    .join-page .join-hero {
+      padding: clamp(40px, 6vw, 80px) 0 clamp(32px, 5vw, 64px);
+      text-align: center;
+    }
+
+    .join-page .join-hero h1 {
+      margin: 0 0 12px;
+      color: var(--main, #153a70);
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      line-height: 1.2;
+    }
+
+    .join-page .join-hero p {
+      margin: 0;
+      color: var(--main, #153a70);
+    }
+
+    /* 넓은 화면: 모집 정보와 사진을 나란히 배치 */
+    .join-page .join-overview {
+      display: flex;
+      align-items: center;
+      gap: clamp(24px, 4vw, 52px);
+    }
+
+    .join-page .join-overview > * {
+      flex: 1 1 0;
+      min-width: 0;
+    }
+
+    .join-page .join-panel {
+      margin: 0;
+      padding: clamp(18px, 3vw, 28px);
+      border-left: 4px solid var(--point, #377dce);
+      border-radius: 12px;
+      background: var(--bg, #f1f6fc);
+    }
+
+    .join-page .join-panel h2 { margin: 0 0 12px; }
+    .join-page .join-panel p { margin: 0; }
+    .join-page .join-panel a { overflow-wrap: anywhere; }
+
+    .join-page .join-photo { margin: 0; }
+
+    .join-page .join-photo img {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(21, 58, 112, .12);
+    }
+
+    .join-page .join-photo figcaption {
+      margin-top: 8px;
+      color: var(--text, #202b3c);
+      font-size: .875rem;
+    }
+
+    .join-page .join-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .join-page .join-table caption {
+      margin-bottom: 8px;
+      text-align: left;
+    }
+
+    .join-page .join-table th,
+    .join-page .join-table td {
+      padding: .625rem .75rem;
+      border: 1px solid #cddceb;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .join-page .join-table th {
+      width: 30%;
+      background: #e4effa;
+    }
+
+    .join-page .join-table td { background: #fff; }
+
+    .join-page .join-details {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      margin-top: clamp(28px, 5vw, 56px);
+    }
+
+    .join-page .join-steps {
+      margin: 0;
+      padding-left: 1.5em;
+    }
+
+    .join-page .join-steps li + li { margin-top: 8px; }
+
+    /* 좁은 화면: 모집 정보 아래에 사진을 배치 */
+    @media (max-width: 700px) {
+      .join-page.container { padding-inline: 16px; }
+      .join-page .join-overview { flex-direction: column; align-items: stretch; }
+      .join-page .join-overview > * { flex: 0 1 auto; }
+    }
   </style>
 </head>
 <body>
@@ -28,51 +131,57 @@
     </nav>
   </header>
 
-  <main class="container">
-    <h1>루터스 가입 안내</h1>
-    <p><strong>2026년 모집 기준</strong> · 지난 모집 안내입니다. 다음 모집 일정과 지원 방법은 새 공지를 확인해 주세요.</p>
-
-    <figure class="join-photo">
-      <img src="../images/rhooters-group.png" alt="응원 무대에서 관객을 배경으로 찍은 루터스 단체 사진" width="800" height="533">
-      <figcaption>2026년 한양대학교 응원 행사 단체 사진</figcaption>
-    </figure>
-
-    <section>
-      <h2>모집 개요</h2>
-      <table class="join-table">
-        <caption>2026년 지원 자격과 모집 기간</caption>
-        <tbody>
-          <tr>
-            <th scope="row">지원 자격</th>
-            <td>한양대학교 신입생</td>
-          </tr>
-          <tr>
-            <th scope="row">모집 기간</th>
-            <td><time datetime="2026-03-03">2026년 3월 3일</time> ~ <time datetime="2026-03-12">3월 12일</time></td>
-          </tr>
-        </tbody>
-      </table>
+  <main class="container join-page">
+    <section class="join-hero">
+      <h1>루터스 가입 안내</h1>
+      <p><strong>2026년 모집 기준</strong> · 지난 모집 안내입니다. 다음 모집 일정과 지원 방법은 새 공지를 확인해 주세요.</p>
     </section>
 
-    <section>
-      <h2>지원 방법</h2>
-      <p>2026년에는 RHooters 링크트리에서 입단지원서를 작성한 뒤 <a href="mailto:rhooters1976@gmail.com">rhooters1976@gmail.com</a>으로 제출했습니다.</p>
-    </section>
+    <div class="join-overview">
+      <section class="join-panel">
+        <h2>모집 개요</h2>
+        <table class="join-table">
+          <caption>2026년 지원 자격과 모집 기간</caption>
+          <tbody>
+            <tr>
+              <th scope="row">지원 자격</th>
+              <td>한양대학교 신입생</td>
+            </tr>
+            <tr>
+              <th scope="row">모집 기간</th>
+              <td><time datetime="2026-03-03">2026년 3월 3일</time> ~ <time datetime="2026-03-12">3월 12일</time></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
 
-    <section>
-      <h2>선발 과정</h2>
-      <ol>
-        <li><strong>지원서 제출:</strong> 모집 기간 안에 입단지원서를 제출합니다.</li>
-        <li><strong>트라이아웃:</strong> 서류 합격자를 대상으로 스텝 배우기와 달리기(남 1.2km, 여 0.8km)를 진행하며, 응원단 활동에 대한 열정과 끈기를 평가합니다.</li>
-        <li><strong>면접:</strong> 트라이아웃 합격자를 대상으로 스텝 평가와 면접을 진행합니다.</li>
-        <li><strong>합격자 발표:</strong> 최종 합격자를 발표합니다.</li>
-      </ol>
-    </section>
+      <figure class="join-photo">
+        <img src="../images/rhooters-group.png" alt="응원 무대에서 관객을 배경으로 찍은 루터스 단체 사진" width="800" height="533">
+        <figcaption>2026년 한양대학교 응원 행사 단체 사진</figcaption>
+      </figure>
+    </div>
 
-    <section>
-      <h2>문의</h2>
-      <p>궁금한 사항은 <a href="https://www.instagram.com/hanyang_rhooters/">한양대학교 응원단 RHooters 인스타그램</a> DM으로 문의해 주세요.</p>
-    </section>
+    <div class="join-details">
+      <section class="join-panel">
+        <h2>지원 방법</h2>
+        <p>2026년에는 RHooters 링크트리에서 입단지원서를 작성한 뒤 <a href="mailto:rhooters1976@gmail.com">rhooters1976@gmail.com</a>으로 제출했습니다.</p>
+      </section>
+
+      <section class="join-panel">
+        <h2>선발 과정</h2>
+        <ol class="join-steps">
+          <li><strong>지원서 제출:</strong> 모집 기간 안에 입단지원서를 제출합니다.</li>
+          <li><strong>트라이아웃:</strong> 서류 합격자를 대상으로 스텝 배우기와 달리기(남 1.2km, 여 0.8km)를 진행하며, 응원단 활동에 대한 열정과 끈기를 평가합니다.</li>
+          <li><strong>면접:</strong> 트라이아웃 합격자를 대상으로 스텝 평가와 면접을 진행합니다.</li>
+          <li><strong>합격자 발표:</strong> 최종 합격자를 발표합니다.</li>
+        </ol>
+      </section>
+
+      <section class="join-panel">
+        <h2>문의</h2>
+        <p>궁금한 사항은 <a href="https://www.instagram.com/hanyang_rhooters/">한양대학교 응원단 RHooters 인스타그램</a> DM으로 문의해 주세요.</p>
+      </section>
+    </div>
   </main>
 
   <footer>오픈소스개발과 활용 · 6조 프로젝트</footer>
