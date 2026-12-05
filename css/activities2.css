@@ -1,0 +1,74 @@
+/* 활동 2 페이지 전용 스타일 (공통 색상·폰트는 common.css 기준) */
+
+main section {
+  margin: 40px 0;
+}
+
+main section > h2 {
+  color: #153A70;
+  border-bottom: 3px solid #377DCE;
+  padding-bottom: 8px;
+  margin-bottom: 20px;
+}
+
+/* 행사별 카드 */
+main section article {
+  background: #F1F6FC;
+  border: 1px solid #A9D3F5;
+  border-radius: 12px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+  font-family: inherit;
+}
+
+main section article h3 {
+  color: #153A70;
+  margin-top: 0;
+}
+
+main section article h4 {
+  color: #377DCE;
+  margin: 20px 0 8px;
+}
+
+main section article ul,
+main section article ol {
+  padding-left: 20px;
+  line-height: 1.7;
+}
+
+/* 출처 줄 */
+main section article p:last-child {
+  font-size: 0.9rem;
+  color: #4a5b73;
+}
+
+main section article a {
+  color: #377DCE;
+  word-break: break-all;
+}
+
+/* PC: 카드를 2열로 */
+@media (min-width: 769px) {
+  main section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  main section > h2,
+  main section > p {
+    grid-column: 1 / -1;
+  }
+
+  main section article {
+    margin-bottom: 0;
+  }
+}
+
+/* 모바일: 카드를 1열로 */
+@media (max-width: 768px) {
+  main section article {
+    padding: 16px;
+  }
+}

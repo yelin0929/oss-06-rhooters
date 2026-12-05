@@ -1,0 +1,210 @@
+/* 응원곡·단복 소개의 배치. 공통 색상은 common.css의 값을 사용합니다. */
+.rhooters-extra-body > header,
+.rhooters-extra-body > header nav {
+  flex-wrap: wrap;
+}
+
+.rhooters-extra {
+  padding-bottom: clamp(2.5rem, 6vw, 4.5rem);
+  line-height: 1.65;
+}
+
+.rhooters-extra .rx-hero {
+  padding: clamp(3rem, 7vw, 5rem) 0 clamp(2.25rem, 5vw, 3.75rem);
+  text-align: center;
+}
+
+.rhooters-extra .rx-kicker {
+  margin: 0 0 .75rem;
+  color: var(--main, #153a70);
+  font-size: .875rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+}
+
+.rhooters-extra .rx-hero h1 {
+  margin: 0 0 .75rem;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  line-height: 1.2;
+}
+
+.rhooters-extra .rx-intro {
+  max-width: 32rem;
+  margin: 0 auto;
+}
+
+.rhooters-extra .rx-button {
+  display: inline-block;
+  margin-top: 1.25rem;
+  padding: .65rem 1.2rem;
+  border-radius: .5rem;
+  background: var(--main, #153a70);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.rhooters-extra .rx-button:hover { text-decoration: underline; }
+
+.rhooters-extra .rx-section + .rx-section {
+  margin-top: clamp(2.25rem, 5vw, 3.5rem);
+}
+
+.rhooters-extra .rx-section h2 {
+  margin: 0 0 1rem;
+  font-size: clamp(1.375rem, 2vw, 1.65rem);
+}
+
+.rhooters-extra .rx-section-intro {
+  margin: -.35rem 0 1rem;
+}
+
+.rhooters-extra .rx-panels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.rhooters-extra .rx-panel {
+  flex: 1 1 calc(50% - .5rem);
+  min-width: 0;
+  padding: 1.125rem 1.25rem;
+  border-left: 4px solid var(--point, #377dce);
+  border-radius: .75rem;
+  background: var(--bg, #f1f6fc);
+}
+
+.rhooters-extra .rx-panel h3 { margin: 0 0 .4rem; }
+.rhooters-extra .rx-panel p,
+.rhooters-extra .rx-panel ul { margin: 0; }
+.rhooters-extra .rx-panel ul { padding-left: 1.25rem; }
+.rhooters-extra .rx-panel li + li { margin-top: .35rem; }
+
+.rhooters-extra .rx-song-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.rhooters-extra .rx-text-link {
+  margin-top: auto;
+  padding-top: .6rem;
+  color: var(--main, #153a70);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+
+.rhooters-extra .rx-track-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rhooters-extra .rx-track-list > li {
+  flex: 0 1 calc(50% - .325rem);
+  min-width: 0;
+}
+
+.rhooters-extra .rx-track {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  min-height: 3rem;
+  height: 100%;
+  padding: .55rem .9rem;
+  border: 1px solid var(--light, #a9d3f5);
+  border-radius: .6rem;
+  background: #fff;
+  color: var(--main, #153a70);
+  text-decoration: none;
+}
+
+.rhooters-extra .rx-track:hover { background: var(--bg, #f1f6fc); }
+.rhooters-extra .rx-track:hover .rx-track-title { text-decoration: underline; }
+
+.rhooters-extra .rx-track-title {
+  flex: 1;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.rhooters-extra .rx-track-number,
+.rhooters-extra .rx-track-time {
+  flex: none;
+  font-size: .875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.rhooters-extra .rx-list-note {
+  margin: 1rem 0 0;
+  color: var(--text, #202b3c);
+}
+
+.rhooters-extra .rx-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.rhooters-extra .rx-photo {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--light, #a9d3f5);
+  border-radius: .75rem;
+  background: #fff;
+}
+
+.rhooters-extra .rx-photo img {
+  display: block;
+  width: 100%;
+  height: clamp(21rem, 41vw, 31rem);
+  object-fit: contain;
+}
+
+.rhooters-extra .rx-photo figcaption {
+  padding: .75rem;
+  text-align: center;
+  color: var(--main, #153a70);
+  background: var(--bg, #f1f6fc);
+  font-weight: 700;
+}
+
+.rhooters-extra .rx-credits {
+  margin-top: 2rem;
+  padding-top: .9rem;
+  border-top: 1px solid var(--light, #a9d3f5);
+  font-size: .875rem;
+}
+
+.rhooters-extra .rx-credits h2 { margin: 0 0 .35rem; font-size: 1rem; }
+.rhooters-extra .rx-credits ul { margin: 0; padding-left: 1.25rem; }
+.rhooters-extra .rx-credits p { margin: 0; }
+
+.rhooters-extra a:focus-visible {
+  outline: 2px solid var(--main, #153a70);
+  outline-offset: 3px;
+}
+
+.rhooters-extra .rx-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (max-width: 700px) {
+  .rhooters-extra .rx-panel,
+  .rhooters-extra .rx-track-list > li {
+    flex-basis: 100%;
+  }
+
+  .rhooters-extra .rx-gallery { grid-template-columns: minmax(0, 1fr); }
+}
