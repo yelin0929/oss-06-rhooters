@@ -5,12 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="한양대학교 응원단 루터스의 소개, 활동, 응원곡, 단복과 가입 안내를 만나보세요.">
   <title>홈 | RHooters</title>
-
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/common.css">
-
   <style>
-    /* 홈 화면의 배치 */
+    /* 홈 화면의 배치. 색상과 글꼴은 팀 공통 스타일을 사용합니다. */
     .home-body > header,
     .home-body > header nav {
       flex-wrap: wrap;
@@ -48,9 +46,7 @@
       line-height: 1.2;
     }
 
-    .home-page h1 span {
-      display: block;
-    }
+    .home-page h1 span { display: block; }
 
     .home-page .home-intro {
       margin: 1rem 0 0;
@@ -80,4 +76,139 @@
       text-decoration: underline;
     }
 
-    .home
+    .home-page .home-action-link,
+    .home-page .home-link-card a {
+      color: var(--main, #153a70);
+      font-weight: 700;
+      text-underline-offset: .18em;
+    }
+
+    .home-page .home-emblem {
+      display: block;
+      flex: none;
+      width: clamp(9rem, 24vw, 15rem);
+      height: auto;
+      margin: 0;
+      border-radius: 50%;
+    }
+
+    .home-page .home-explore {
+      margin-top: clamp(2rem, 5vw, 3.5rem);
+    }
+
+    .home-page .home-explore h2 {
+      margin: 0 0 1rem;
+    }
+
+    .home-page .home-link-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .home-page .home-link-card {
+      display: flex;
+      flex: 1 1 14rem;
+      flex-direction: column;
+      min-width: 0;
+      margin: 0;
+      padding: 1.125rem 1.25rem;
+      border: 1px solid var(--light, #a9d3f5);
+      border-left: 4px solid var(--point, #377dce);
+      border-radius: .75rem;
+      background: var(--bg, #f1f6fc);
+      line-height: 1.6;
+    }
+
+    .home-page .home-link-card h3 { margin: 0 0 .4rem; }
+    .home-page .home-link-card p { margin: 0 0 .75rem; }
+
+    .home-page .home-card-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .25rem 1rem;
+      margin-top: auto;
+    }
+
+    .home-page .home-credit {
+      margin: 1.5rem 0 0;
+      font-size: .875rem;
+    }
+
+    .home-page a:focus-visible {
+      outline: 2px solid var(--main, #153a70);
+      outline-offset: 3px;
+    }
+
+    @media (max-width: 700px) {
+      .home-page .home-hero {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .home-page .home-actions { justify-content: center; }
+      .home-page .home-link-card { flex-basis: 100%; }
+    }
+  </style>
+</head>
+<body class="home-body">
+  <header>
+    <a class="logo" href="index.html">RHooters</a>
+    <nav aria-label="주 메뉴">
+      <a href="index.html" aria-current="page">홈</a>
+      <a href="pages/about.html">루터스 소개</a>
+      <a href="pages/activities1.html">활동 1</a>
+      <a href="pages/activities2.html">활동 2</a>
+      <a href="pages/cheer-songs.html">응원곡</a>
+      <a href="pages/uniforms.html">단복 소개</a>
+      <a href="pages/join.html">가입 안내</a>
+    </nav>
+  </header>
+
+  <main class="container home-page">
+    <section class="home-hero" aria-labelledby="home-title">
+      <div class="home-hero-copy">
+        <p class="home-label" lang="en">HANYANG UNIVERSITY</p>
+        <h1 id="home-title">한양대학교 응원단 <span>루터스 (RHooters)</span></h1>
+        <p class="home-intro">한양대학교의 엔진, 한양대학교의 원동력!</p>
+        <div class="home-actions">
+          <a class="btn" href="pages/about.html">루터스 소개</a>
+          <a class="home-action-link" href="pages/join.html">가입 안내</a>
+        </div>
+      </div>
+      <img class="home-emblem" src="images/rhooters-logo.png" alt="한양대학교 응원단 루터스 로고" width="240" height="240">
+    </section>
+
+    <section class="home-explore" aria-labelledby="home-explore-title">
+      <h2 id="home-explore-title">루터스 둘러보기</h2>
+      <div class="home-link-grid">
+        <article class="card home-link-card">
+          <h3>주요 활동</h3>
+          <p>훈련과 응원제전부터 카니발과 교류전까지, 루터스의 활동을 만나보세요.</p>
+          <div class="home-card-links">
+            <a href="pages/activities1.html">활동 1 보기</a>
+            <a href="pages/activities2.html">활동 2 보기</a>
+          </div>
+        </article>
+        <article class="card home-link-card">
+          <h3>한양대 응원곡</h3>
+          <p>응원곡에 얽힌 이야기를 읽고, 듣고 싶은 곡을 골라보세요.</p>
+          <div class="home-card-links">
+            <a href="pages/cheer-songs.html">응원곡 듣기</a>
+          </div>
+        </article>
+        <article class="card home-link-card">
+          <h3>루터스 단복</h3>
+          <p>무대에서 입는 단복의 모습과 착용·관리 수칙을 알아보세요.</p>
+          <div class="home-card-links">
+            <a href="pages/uniforms.html">단복 살펴보기</a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <p class="home-credit">로고 출처: 팀 프로젝트 제공 자료</p>
+  </main>
+
+  <footer>오픈소스개발과 활용 · 6조 프로젝트</footer>
+</body>
+</html>
