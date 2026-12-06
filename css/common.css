@@ -40,3 +40,48 @@ h1, h2, h3 {
     border-radius: 16px;
     padding: 24px;
 }
+
+/* 공통 헤더 */
+.site-header {
+    background: white;
+    border-bottom: 1px solid #d5dce7;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.logo {
+    color: var(--main);
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.site-header nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.site-header nav a {
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.site-header nav a:hover {
+    color: var(--point);
+}
+
+.site-header nav a[aria-current="page"] {
+    color: var(--point);
+    font-weight: bold;
+}

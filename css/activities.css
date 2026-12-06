@@ -1,0 +1,459 @@
+
+/* =================================
+   RHOOTERS ACTIVITIES PAGE
+================================= */
+
+/* 기본 설정 */
+html {
+  scroll-behavior: smooth;
+}
+
+.activities-hero,
+.activity,
+.activity-bottom {
+  box-sizing: border-box;
+}
+
+.activities-hero *,
+.activity *,
+.activity-bottom * {
+  box-sizing: border-box;
+}
+
+/* =================================
+   1. HERO SECTION
+================================= */
+
+.activities-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 90px 0 75px;
+  background:
+    radial-gradient(circle at 85% 20%,
+      rgba(90, 155, 235, 0.19), transparent 30%),
+    linear-gradient(120deg, #eaf3ff, #f7faff 65%, #e1edff);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-label {
+  display: inline-block;
+  color: #397bc0;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+  margin-bottom: 20px;
+}
+
+.activities-hero h1 {
+  color: #163b68;
+  font-size: clamp(38px, 5vw, 60px);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -2px;
+  margin: 0 0 18px;
+}
+
+.activities-hero h1 span {
+  color: #4388d0;
+}
+
+.activities-hero p {
+  color: #657991;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 35px;
+}
+
+/* HERO 하단 바로가기 카드 */
+
+.hero-stats {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.hero-stats a {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 135px;
+  padding: 16px 22px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid #e0eaf6;
+  border-radius: 14px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.hero-stats a:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(45, 91, 145, 0.12);
+  background: #fff;
+}
+
+.hero-stats strong {
+  color: #3279c3;
+  font-size: 26px;
+}
+
+.hero-stats span {
+  color: #71849b;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+/* =================================
+   2. ACTIVITY COMMON
+================================= */
+
+.activity {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 65px;
+  padding-top: 100px;
+  padding-bottom: 100px;
+  scroll-margin-top: 90px;
+}
+
+.activity-bg {
+  background: #f5f8fc;
+  max-width: none;
+  padding-left: max(24px, calc((100% - 1200px) / 2));
+  padding-right: max(24px, calc((100% - 1200px) / 2));
+}
+
+/* 텍스트 영역 */
+
+.activity-text {
+  min-width: 0;
+}
+
+.activity-num {
+  display: inline-block;
+  color: #4285cb;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.activity-text h2 {
+  color: #193d69;
+  font-size: clamp(27px, 3vw, 36px);
+  font-weight: 800;
+  line-height: 1.35;
+  letter-spacing: -1px;
+  margin: 0 0 22px;
+}
+
+.activity-text p {
+  color: #64758a;
+  font-size: 15px;
+  line-height: 2;
+  margin-bottom: 15px;
+}
+
+.activity-description {
+  color: #415d7c !important;
+  font-size: 16px !important;
+  font-weight: 500;
+}
+
+.highlight {
+  color: #347fc8;
+  font-size: 18px;
+}
+
+/* =================================
+   3. TRAINING SCHEDULE CARDS
+================================= */
+
+.schedule-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.schedule-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 17px;
+  background: #f5f8fc;
+  border: 1px solid #e7eef7;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.schedule-card:hover {
+  background: #eaf3ff;
+  border-color: #c9def5;
+  transform: translateX(5px);
+}
+
+.schedule-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 39px;
+  height: 39px;
+  color: #347fc8;
+  background: #e2efff;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.schedule-card strong {
+  display: block;
+  color: #234b77;
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.schedule-card p {
+  color: #536d89;
+  font-size: 14px;
+  margin: 0 0 3px;
+}
+
+.schedule-card small {
+  color: #8a9bb0;
+  font-size: 12px;
+}
+
+/* =================================
+   4. PHOTO DESIGN
+================================= */
+
+.activity-photo {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: 390px;
+  border-radius: 17px;
+  background: #eaf0f7;
+  box-shadow: 0 14px 35px rgba(28, 61, 101, 0.13);
+}
+
+.activity-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.activity-photo:hover img {
+  transform: scale(1.045);
+}
+
+.photo-caption {
+  position: absolute;
+  bottom: 18px;
+  left: 18px;
+  color: #fff;
+  background: rgba(15, 43, 76, 0.65);
+  padding: 9px 14px;
+  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  backdrop-filter: blur(6px);
+}
+
+/* 사진 2장 배치 */
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+}
+
+.photo-grid img {
+  min-width: 0;
+}
+
+.photo-grid img:first-child {
+  border-radius: 17px 0 0 17px;
+}
+
+.photo-grid img:last-child {
+  border-radius: 0 17px 17px 0;
+}
+
+/* =================================
+   5. ACTIVITY TAGS
+================================= */
+
+.activity-tag {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+  margin-top: 27px;
+}
+
+.activity-tag span {
+  padding: 9px 13px;
+  color: #3678ba;
+  background: #eaf3ff;
+  border: 1px solid #dceafa;
+  border-radius: 30px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+/* =================================
+   6. BOTTOM BANNER
+================================= */
+
+.activity-bottom {
+  padding: 75px 20px;
+  text-align: center;
+  color: #fff;
+  background:
+    radial-gradient(circle at 80% 10%,
+      rgba(100, 164, 235, 0.3), transparent 35%),
+    linear-gradient(120deg, #15385f, #24588d);
+}
+
+.activity-bottom > span {
+  color: #a9d2ff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.activity-bottom h2 {
+  font-size: clamp(25px, 4vw, 36px);
+  margin: 17px 0 12px;
+}
+
+.activity-bottom p {
+  color: #d2e3f5;
+  font-size: 14px;
+  margin-bottom: 28px;
+}
+
+.activity-bottom a {
+  display: inline-block;
+  padding: 13px 25px;
+  color: #1d4d7e;
+  background: #fff;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 800;
+  transition: 0.3s ease;
+}
+
+.activity-bottom a:hover {
+  color: #fff;
+  background: #4388d0;
+  transform: translateY(-3px);
+}
+
+/* =================================
+   7. SCROLL ANIMATION
+================================= */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* =================================
+   8. RESPONSIVE
+================================= */
+
+@media (max-width: 850px) {
+  .activity {
+    gap: 35px;
+    padding-top: 70px;
+    padding-bottom: 70px;
+  }
+
+  .activity-photo {
+    height: 320px;
+  }
+}
+
+@media (max-width: 650px) {
+  .activities-hero {
+    padding: 65px 0 50px;
+  }
+
+  .hero-stats {
+    gap: 8px;
+  }
+
+  .hero-stats a {
+    min-width: 0;
+    flex: 1;
+    padding: 13px 12px;
+  }
+
+  .activity {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding-top: 55px;
+    padding-bottom: 55px;
+  }
+
+  .activity-bg {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .activity-photo {
+    height: 280px;
+    grid-row: 1;
+  }
+
+  .activity-text {
+    grid-row: 2;
+  }
+
+  .activity-text h2 {
+    font-size: 28px;
+  }
+
+  .activity-text p {
+    font-size: 14px;
+  }
+
+  .schedule-card {
+    padding: 14px;
+  }
+
+  .activity-bottom {
+    padding: 55px 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  * {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
