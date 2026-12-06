@@ -114,23 +114,29 @@
     /* 좁은 화면: 모집 정보 아래에 사진을 배치 */
     @media (max-width: 700px) {
       .join-page.container { padding-inline: 16px; }
-      .join-page .join-overview { flex-direction: column; align-items: stretch; }
+      .join-page .join-overview {
+        flex-direction: column;
+        align-items: stretch;
+      }
       .join-page .join-overview > * { flex: 0 1 auto; }
     }
   </style>
 </head>
+
 <body>
-  <header>
-    <a class="logo" href="../index.html">RHooters</a>
-    <nav aria-label="주 메뉴">
-      <a href="../index.html">홈</a>
-      <a href="about.html">루터스 소개</a>
-      <a href="activities1.html">활동 1</a>
-      <a href="activities2.html">활동 2</a>
-      <a href="cheer-songs.html">응원곡</a>
-      <a href="uniforms.html">단복 소개</a>
-      <a href="join.html" aria-current="page">가입 안내</a>
-    </nav>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="../index.html">RHooters</a>
+      <nav aria-label="주 메뉴">
+        <a href="../index.html">홈</a>
+        <a href="about.html">루터스 소개</a>
+        <a href="activities1.html">활동 1</a>
+        <a href="activities2.html">활동 2</a>
+        <a href="cheer-songs.html">응원곡</a>
+        <a href="uniforms.html">단복 소개</a>
+        <a href="join.html" aria-current="page">가입 안내</a>
+      </nav>
+    </div>
   </header>
 
   <main class="container join-page">
@@ -151,14 +157,21 @@
             </tr>
             <tr>
               <th scope="row">모집 기간</th>
-              <td><time datetime="2026-03-03">2026년 3월 3일</time> ~ <time datetime="2026-03-12">3월 12일</time></td>
+              <td>
+                <time datetime="2026-03-03">2026년 3월 3일</time>
+                ~
+                <time datetime="2026-03-12">3월 12일</time>
+              </td>
             </tr>
           </tbody>
         </table>
       </section>
 
       <figure class="join-photo">
-        <img src="../images/rhooters-group.png" alt="응원 무대에서 관객을 배경으로 찍은 루터스 단체 사진" width="800" height="533">
+        <img src="../images/rhooters-group.png"
+             alt="응원 무대에서 관객을 배경으로 찍은 루터스 단체 사진"
+             width="800"
+             height="533">
         <figcaption>2026년 한양대학교 응원 행사 단체 사진</figcaption>
       </figure>
     </div>
@@ -166,7 +179,10 @@
     <div class="join-details">
       <section class="join-panel">
         <h2>지원 방법</h2>
-        <p>2026년에는 RHooters 링크트리에서 입단지원서를 작성한 뒤 <a href="mailto:rhooters1976@gmail.com">rhooters1976@gmail.com</a>으로 제출했습니다.</p>
+        <p>
+          2026년에는 RHooters 링크트리에서 입단지원서를 작성한 뒤
+          <a href="mailto:rhooters1976@gmail.com">rhooters1976@gmail.com</a>으로 제출했습니다.
+        </p>
       </section>
 
       <section class="join-panel">
@@ -181,11 +197,17 @@
 
       <section class="join-panel">
         <h2>문의</h2>
-        <p>궁금한 사항은 <a href="https://www.instagram.com/hanyang_rhooters/">한양대학교 응원단 RHooters 인스타그램</a> DM으로 문의해 주세요.</p>
+        <p>
+          궁금한 사항은
+          <a href="https://www.instagram.com/hanyang_rhooters/">한양대학교 응원단 RHooters 인스타그램</a>
+          DM으로 문의해 주세요.
+        </p>
       </section>
     </div>
   </main>
 
-  <footer>오픈소스개발과 활용 · 6조 프로젝트</footer>
+  <footer class="site-footer">
+    오픈소스개발과 활용 · 6조 프로젝트
+  </footer>
 </body>
 </html>
