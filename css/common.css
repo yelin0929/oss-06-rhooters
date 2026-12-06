@@ -85,3 +85,13 @@ h1, h2, h3 {
     color: var(--point);
     font-weight: bold;
 }
+/* 공통 헤더 너비 및 여백 통일 */
+.site-header {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+}
+
+.site-header nav {
+    margin-top: 0;
+}
