@@ -72,3 +72,24 @@ main section article a {
     padding: 16px;
   }
 }
+
+/* ===== 여기서부터 추가된 코드 ===== */
+.activity-photo {
+  margin: 16px 0;
+  text-align: center;
+}
+
+.activity-photo img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 8px;
+}
+
+.activity-photo figcaption {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: #4a5b73;
+}
